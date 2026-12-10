@@ -1,0 +1,52 @@
+{
+  "hash": "2c4796d5",
+  "configHash": "91d53dde",
+  "lockfileHash": "2ed0ab1d",
+  "browserHash": "7cdddb18",
+  "optimized": {
+    "js-tiktoken": {
+      "src": "../../node_modules/js-tiktoken/dist/index.js",
+      "file": "js-tiktoken.js",
+      "fileHash": "21dee604",
+      "needsInterop": false
+    },
+    "react-dom/client": {
+      "src": "../../node_modules/react-dom/client.js",
+      "file": "react-dom_client.js",
+      "fileHash": "e0761b5c",
+      "needsInterop": true
+    },
+    "react": {
+      "src": "../../node_modules/react/index.js",
+      "file": "react.js",
+      "fileHash": "d3af4135",
+      "needsInterop": true
+    },
+    "react/jsx-dev-runtime": {
+      "src": "../../node_modules/react/jsx-dev-runtime.js",
+      "file": "react_jsx-dev-runtime.js",
+      "fileHash": "d2351a0b",
+      "needsInterop": true
+    },
+    "recharts": {
+      "src": "../../node_modules/recharts/es6/index.js",
+      "file": "recharts.js",
+      "fileHash": "f2fc1204",
+      "needsInterop": false
+    }
+  },
+  "chunks": {
+    "react-CMum_NdB": {
+      "file": "react-CMum_NdB.js",
+      "isDynamicEntry": false
+    },
+    "react-dom-DOTDqbqz": {
+      "file": "react-dom-DOTDqbqz.js",
+      "isDynamicEntry": false
+    },
+    "rolldown-runtime-nwr4M8im": {
+      "file": "rolldown-runtime-nwr4M8im.js",
+      "isDynamicEntry": false
+    }
+  }
+}
